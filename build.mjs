@@ -116,8 +116,32 @@ function page(path,title,content){
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header>
   <a class="brand" href="${root}index.html" aria-label="Seshu Pavan Mutyala home">Seshu Pavan Mutyala</a>
-  <nav>${menu}</nav>
+  <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false" hidden>
+    <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <path d="M2 5h20M2 12h20M2 19h20"/>
+      <path d="M5 5l14 14M19 5L5 19"/>
+    </svg>
+  </button>
+  <nav id="site-nav">${menu}</nav>
 </header>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+  const closeMenu = () => toggle.setAttribute('aria-expanded', 'false');
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', !isOpen()));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && isOpen()) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest('header')) closeMenu();
+  });
+  window.addEventListener('pageshow', closeMenu);
+  matchMedia('(max-width: 730px)').addEventListener('change', closeMenu);
+</script>
 <main id="main" class="${path ? 'content' : 'home'}">${content}</main>
 <footer>© Seshu Pavan Mutyala${path.includes('/')?' · <a href="#top">Back to top ↑</a>':''}</footer>
 </body></html>`);
