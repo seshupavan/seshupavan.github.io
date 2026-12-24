@@ -1,3 +1,3 @@
 # Seshu Pavan Mutyala
 
-Software Engineer in India
+Senior Data Analyst

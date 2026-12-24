@@ -1,11 +1,15 @@
 # About
 
-I have nearly 1 year of experience working as a product engineer at a deep-tech startup that developed a speech therapy application for stuttering and other speech disorders. My role includes working on user experience, product research, design & development, collaborating with our team and healthcare providers to formulate technological solutions, and evaluating machine learning models for their practical use cases.
+I’m Pavan. I’ve been working with investment and insurance data at Cognizant since 2020.
 
-The transformative potential of Artificial Intelligence (AI) in healthcare is something I strongly believe in, especially for detection, diagnosis and enhancing communication between patients and healthcare providers. To explore these possibilities further, I actively participate in the [MEXA community](https://mexa.app/), engaging in collaborative projects and hackathons focused on Generative AI in mental healthcare.
+On the investment side, I look at how funds perform against their benchmarks and how much of the difference comes from the mix of assets they hold. In insurance, I’ve studied how often people file claims, how much those claims cost, and how long they take to settle.
 
-I enjoy contributing to open science initiatives. The [Community Computer Vision Course](https://huggingface.co/learn/computer-vision-course/en/unit0/welcome/welcome#meet-our-team) I co-authored for Hugging Face is being read by thousands of people. Our proposed solution for better diagnosing mental health using a multimodal approach—incorporating text, speech, and video—won 3rd prize out of 22 teams in a hackathon. You can check our [submission deck](https://airtable.com/app3qpCRLWwTWEy6S/shrel1FAU9sB7zypZ?detail=eyJwYWdlSWQiOiJwYWc2c1Bydm5LQXVjbXI4cyIsInJvd0lkIjoicmVjQTFDNmZkMGp6YjFkTHciLCJzaG93Q29tbWVudHMiOmZhbHNlLCJxdWVyeU9yaWdpbkhpbnQiOnsidHlwZSI6InBhZ2VFbGVtZW50IiwiZWxlbWVudElkIjoicGVsQVlySkw0dGhqTkZkUVMiLCJxdWVyeUNvbnRhaW5lcklkIjoicGVsMEtzdTJrWWUxcjZ6TnQifX0).
+I use SQL and Python to check the numbers across systems, then build dashboards in Power BI and Tableau. On one project, I automated the way we prepared investment reports and cut the turnaround time by 60%.
 
-Beyond technology, I enjoy reading books, playing badminton, gardening, and pursuing anything that sparks my curiosity and amazement.
+I’m also interested in how technology can help people communicate. I worked on a speech therapy app and [wrote about what I learned](../blog/speech-therapy-apps/index.html) from conversations with people who stutter and speech therapists.
 
-If we've crossed paths before or you'd like to share something anonymously, you can give me [anonymous feedback](https://www.admonymous.co/pavan05).
+I co-authored part of Hugging Face’s [Community Computer Vision Course](../projects/community-computer-vision-course/index.html). At a [MEXA](https://mexa.app/) hackathon, my team explored how [text, speech and video could inform mental health assessments](../projects/multimodal-mental-health-assessment/index.html). We placed third out of 22 teams.
+
+Away from the screen, I enjoy reading, playing badminton and gardening.
+
+If we’ve crossed paths, I’d love to hear from you. You can [leave anonymous feedback](https://www.admonymous.co/pavan05).

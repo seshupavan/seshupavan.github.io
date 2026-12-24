@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from 'node:fs';
+import { copyFileSync, readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from './vendor/marked.mjs';
@@ -150,12 +150,19 @@ page('','',home);
 collection('blog', posts);
 collection('projects', projects);
 for(const key of ['about','now','favourites']) page(key,nav[key],marked.parse(read('pages/'+key+'.md')));
+const imageDir = 'projects/images';
+if (existsSync(imageDir)) {
+  mkdirSync('dist/'+imageDir, {recursive:true});
+  for (const name of readdirSync(imageDir)) {
+    if (/^[a-z0-9-]+\.png$/.test(name)) copyFileSync(imageDir+'/'+name, 'dist/'+imageDir+'/'+name);
+  }
+}
 const files=readdirSync('dist',{recursive:true}).filter(f=>f.endsWith('.html'));
 for(const file of files){
   const html=read('dist/'+file);
   if(html.match(/<h1\b/g)?.length!==1) throw Error('Expected one heading in '+file);
-  for(const [,url] of html.matchAll(/href="([^"]+)"/g)){
-    if(/^(https?:|mailto:|#)/.test(url)) continue;
+  for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+    if(/^(https?:|mailto:|data:|#)/.test(url)) continue;
     const target=resolve('dist',dirname(file),url.split('#')[0]);
     if(relative('dist',target).startsWith('..'+sep)||!existsSync(target)) throw Error('Broken link '+url+' in '+file);
   }

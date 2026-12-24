@@ -121,3 +121,68 @@ blockquote { margin-left: 0; padding-left: 1em; border-left: 3px solid var(--rul
 @media (max-width: 360px) {
   body { padding: 0 12px }
 }
+
+/* Project examples */
+.frames {
+  margin: 1.6em 0;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.frames figcaption { font-weight: 600 }
+.frames p { margin: .5em 0 0; color: var(--muted) }
+/* FullCircle's phone and desktop mockups share a common height. */
+.fullcircle {
+  display: grid;
+  grid-template-columns: 1fr 2.89fr;
+  gap: 18px;
+  margin: 1.6em 0 0;
+}
+.fullcircle figure { margin: 0; min-width: 0 }
+.fullcircle a { display: block; cursor: zoom-in }
+.fullcircle img { display: block; width: 100%; border-radius: 6px }
+.fullcircle figcaption { margin-top: 8px; font-size: 15px; font-weight: 600 }
+.mockup-note { color: var(--muted); font-size: 14px; margin: .6rem 0 1.6rem }
+@media (max-width: 560px) {
+  .fullcircle { grid-template-columns: 1fr; text-align: center }
+  .fullcircle figure:first-child { width: min(60%, 190px); justify-self: center }
+  .mockup-note { text-align: center }
+}
+.sequence {
+  display: flex;
+  gap: clamp(6px, 1.6vw, 15px);
+  margin: 16px 0 12px;
+}
+.sequence span {
+  flex: 1;
+  aspect-ratio: 1.3;
+  position: relative;
+  border-radius: 4px;
+  background:
+    linear-gradient(#fafafa, #fafafa) center / 100% 2px no-repeat,
+    linear-gradient(#ffffff90, #ffffff90) center / 1px 66% no-repeat,
+    linear-gradient(90deg, transparent 11%, #ffffff90 11% 12%, transparent 12% 88%, #ffffff90 88% 89%, transparent 89%),
+    linear-gradient(transparent 16%, #ffffff90 16% 17%, transparent 17% 83%, #ffffff90 83% 84%, transparent 84%),
+    #155958;
+}
+.sequence span::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(10px, 2vw, 17px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #e4f574;
+  box-shadow: 0 2px 4px #0006;
+  transform: translate(-50%, -50%);
+}
+.sequence span:first-child::after { top: 29%; left: 34% }
+.sequence span:last-child::after { top: 71%; left: 66% }
+.frames label { display: inline-flex; align-items: center; gap: 8px; padding: 6px 0; cursor: pointer }
+.frames input { width: 18px; height: 18px; margin: 0; accent-color: var(--link) }
+.frames:has(:checked) .sequence { flex-direction: row-reverse }
+.frames .reverse, .frames:has(:checked) .forward { display: none }
+.frames:has(:checked) .reverse { display: inline }
