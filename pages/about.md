@@ -1,8 +1,4 @@
----
-title: "About"
-description: "About Seshu Pavan Mutyala"
-showTableOfContents: false
----
+# About
 
 I have nearly 1 year of experience working as a product engineer at a deep-tech startup that developed a speech therapy application for stuttering and other speech disorders. My role includes working on user experience, product research, design & development, collaborating with our team and healthcare providers to formulate technological solutions, and evaluating machine learning models for their practical use cases.
 

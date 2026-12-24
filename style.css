@@ -1,0 +1,43 @@
+:root{color-scheme:light dark;--paper:#fcfaf5;--ink:#242922;--body:#434840;--accent:#a44425;--rule:#dcdcd0;--muted:#63665d}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#191d1b;--ink:#fffaf0;--body:#d8d9cf;--accent:#ffac82;--rule:#404843;--muted:#b4baaf}
+}
+body{max-width:720px;margin:auto;padding:0 6%;background:var(--paper);color:var(--body);font:20px/1.65 Georgia,serif;overflow-wrap:anywhere}
+header,nav,footer,.social,.section,.brand,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.4rem}
+header,footer,.social,small,.section,.more,.row time{font:15px/1.55 system-ui,sans-serif}
+header{padding:30px 0;border-bottom:1px solid var(--rule)}
+a{color:var(--accent);text-underline-offset:5px}
+header a,footer a,.row,h3 a{color:var(--ink)}
+header a,footer a,.section a,.social a,.more,h3 a,.row{text-decoration:none}
+a:hover,a:focus-visible,[aria-current]{color:var(--accent);text-decoration:underline}
+.skip{position:absolute;top:-10rem;background:var(--paper)}
+.skip:focus{top:0}
+.brand{font:bold 26px Georgia,serif;gap:10px;letter-spacing:-1px}
+svg{color:var(--accent)}
+main{padding:clamp(42px,6vw,74px) 0 60px;min-height:52vh}
+h1,h2,h3{font-weight:400;line-height:1.15;letter-spacing:-.035em;margin:1em 0 .45em;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(39px,6vw,54px);margin-top:0}
+.more+h1{margin-top:.55em}
+.intro h1{font-size:clamp(39px,6vw,62px)}
+.intro p{max-width:645px;font-size:clamp(20px,3vw,24px);line-height:1.5;margin:18px 0 24px}
+.social{justify-content:flex-start}
+.section{margin-top:64px;padding-bottom:13px;border-bottom:1px solid var(--rule)}
+.section h2{font:600 13px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;margin:0}
+article{padding:28px 0 8px}
+article+article{border-top:1px solid var(--rule);margin-top:25px}
+small,footer,.row time{color:var(--muted);font-size:14px}
+small span{padding:0 5px}
+h3{font-size:clamp(29px,4vw,37px);margin:9px 0 12px}
+article p{margin:0 0 15px;max-width:630px}
+.row,footer{padding:24px 0;border-top:1px solid var(--rule)}
+footer{padding-bottom:36px}
+pre{overflow:auto;padding:1em;background:var(--rule)}
+img{max-width:100%;height:auto}
+blockquote{margin-left:0;padding-left:1em;border-left:3px solid var(--accent)}
+@media(max-width:620px){
+ header{padding:20px 0;gap:16px}
+ nav{width:100%;gap:8px;font-size:clamp(13px,3.5vw,15px)}
+ .row{gap:5px}
+ .section{margin-top:48px}
+ body{font-size:18px}
+}
