@@ -8,7 +8,7 @@ I use SQL and Python to check the numbers across systems, then build dashboards 
 
 I’m also interested in how technology can help people communicate. I worked on a speech therapy app and [wrote about what I learned](../blog/speech-therapy-apps/index.html) from conversations with people who stutter and speech therapists.
 
-I co-authored part of Hugging Face’s [Community Computer Vision Course](../projects/community-computer-vision-course/index.html). At a [MEXA](https://mexa.app/) hackathon, my team explored how [text, speech and video could inform mental health assessments](../projects/multimodal-mental-health-assessment/index.html). We placed third out of 22 teams.
+I co-wrote [Fundamentals of Computer Vision](../projects/community-computer-vision-course/index.html), the first unit of Hugging Face’s Community Computer Vision Course. At a [MEXA](https://mexa.app/) hackathon, my team explored how [text, speech and video could inform mental health assessments](../projects/multimodal-mental-health-assessment/index.html). We placed third out of 22 teams.
 
 Away from the screen, I enjoy reading, playing badminton and gardening.
 
