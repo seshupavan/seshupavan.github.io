@@ -150,11 +150,13 @@ page('','',home);
 collection('blog', posts);
 collection('projects', projects);
 for(const key of ['about','favourites']) page(key,nav[key],marked.parse(read('pages/'+key+'.md')));
-const imageDir = 'projects/images';
-if (existsSync(imageDir)) {
-  mkdirSync('dist/'+imageDir, {recursive:true});
+for (const [source, section] of [['posts', 'blog'], ['projects', 'projects']]) {
+  const imageDir = source + '/images';
+  if (!existsSync(imageDir)) continue;
+  const outputDir = 'dist/' + section + '/images';
+  mkdirSync(outputDir, {recursive:true});
   for (const name of readdirSync(imageDir)) {
-    if (/^[a-z0-9-]+\.png$/.test(name)) copyFileSync(imageDir+'/'+name, 'dist/'+imageDir+'/'+name);
+    if (/^[a-z0-9-]+\.png$/.test(name)) copyFileSync(imageDir+'/'+name, outputDir+'/'+name);
   }
 }
 const files=readdirSync('dist',{recursive:true}).filter(f=>f.endsWith('.html'));

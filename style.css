@@ -88,6 +88,9 @@ p { margin: .75em 0 1.2em }
 .posts time { text-align: right; font-variant-numeric: tabular-nums }
 .posts a { font-weight: 700; justify-self: start }
 article { max-width: 70ch; margin: auto }
+.post-image { margin: 1.5em 0 }
+.post-image img { display: block; width: 100%; border-radius: 5px; cursor: zoom-in }
+.post-image figcaption { color: var(--muted); font-size: 15px; line-height: 1.5; margin-top: 8px }
 article h1 { margin: .6em 0 .3em }
 article small { display: block; margin-bottom: 2em }
 .back { font-size: 16px }
