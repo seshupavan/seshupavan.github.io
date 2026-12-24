@@ -17,7 +17,6 @@ The build replaces `dist/` each time. Always edit the source files.
 | Homepage name and tagline | [pages/home.md](../pages/home.md) |
 | About | [pages/about.md](../pages/about.md) |
 | Favourites | [pages/favourites.md](../pages/favourites.md) |
-| Now | [pages/now.md](../pages/now.md) |
 | Blog posts | [posts/](../posts/) |
 | Project pages | [projects/](../projects/) |
 | Colours, fonts and spacing | [style.css](../style.css) |
