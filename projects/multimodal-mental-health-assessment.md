@@ -3,11 +3,9 @@ title: Multimodal mental health assessment
 date: 2025-01-15
 ---
 
-I stutter. If I pause halfway through a voice note, I might know exactly what I want to say and still take a few seconds to get the word out. I was curious about what a model listening to that recording would make of the pause.
+Can we use AI to assist Clinicians for better supporting their clients? I got to explore this question as the product engineer on **FullCircle**, a prototype my team, RO Hackers, built for the MEXA hackathon. We placed third out of 22 teams.
 
-I got to explore that question as the product engineer on **FullCircle**, a prototype my team, RO Hackers, built for the MEXA hackathon. We placed third out of 22 teams.
-
-## Between appointments
+## The Problem
 
 Young people in rural and remote Australia can go weeks between appointments with a psychologist. Say you fell out with a friend on the way home from school. Three weeks later you might be friends again and never think to bring it up.
 

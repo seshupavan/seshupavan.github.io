@@ -5,7 +5,7 @@ summary: Insights from a start-up, hundreds of conversations and self-reflection
 minutes: 9
 ---
 
-I recently wrapped up my work as a product engineer at a startup focused on creating a speech therapy app for stuttering and other speech disorders. As a Person Who Stutters (PWS) myself, I was fortunate to be part of a team exploring technology that could help people like us. Although the startup didn’t succeed, I still believe in the core ideas behind making a better speech therapy app for adults who stutter. These ideas come from hundreds of conversations with PWS worldwide, discussions with Speech-Language Pathologists (SLPs), surveys, and my own research.
+I recently wrapped up my work on a project creating a speech therapy app for stuttering and other speech disorders. As a Person Who Stutters (PWS) myself, I was fortunate to be part of a team exploring technology that could help people like us. Although the project didn't sailed well, I still believe in the core ideas behind making a better speech therapy app for adults who stutter. These ideas come from hundreds of conversations with PWS worldwide, discussions with Speech-Language Pathologists (SLPs), surveys, and my own research.
 <br> I want to document these ideas in this blog post before moving on to the next stage of my career or for someone working in this field might find them useful. Some ideas may be well known but hard to implement due to corporate constraints, while others might offer fresh insights into what users actually want. Finally, because AI is evolving so rapidly in speech therapy, I’ve left a few open-ended questions for you to explore.
 
 ## Fundamentals of Speech Therapy Apps

@@ -3,7 +3,7 @@ title: Community Computer Vision Course
 date: 2023-12-05
 ---
 
-I co-wrote all ten lessons of [Unit 1, Fundamentals of Computer Vision](https://huggingface.co/learn/computer-vision-course/en/unit1/chapter1/motivation), for Hugging Face’s Community Computer Vision Course.
+I co-wrote the lessons for [Unit 1, Fundamentals of Computer Vision](https://huggingface.co/learn/computer-vision-course/en/unit1/chapter1/motivation), for Hugging Face’s Community Computer Vision Course.
 
 We start with something most of us can do without giving it much thought. Someone kicks a ball towards you and you kick it back. By the time your foot meets the ball, you’ve already figured out where it is, how fast it’s moving and where you need to be to kick it.
 
